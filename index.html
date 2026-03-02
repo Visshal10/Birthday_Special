@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Sneha ✨</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-pink: #ffafbd;
+            --soft-gold: #e2b04a;
+            --deep-text: #4a4a4a;
+            --bg-gradient: linear-gradient(135deg, #ffafbd 0%, #ffc3a0 100%);
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Poppins', sans-serif;
+            overflow: hidden;
+            background: var(--bg-gradient);
+            color: var(--deep-text);
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .page {
+            display: none;
+            max-width: 600px;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        .active { display: block; }
+
+        h1 { font-family: 'Dancing Script', cursive; font-size: 3rem; color: #d63384; margin-bottom: 10px; }
+        p { line-height: 1.6; font-size: 1.1rem; }
+        .highlight { font-weight: 600; color: #b91d47; }
+
+        button {
+            margin-top: 30px;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 25px;
+            background: white;
+            color: #d63384;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        button:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(0,0,0,0.15); }
+
+        .emoji-float { font-size: 2rem; display: block; margin-bottom: 10px; }
+
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="page active" id="page1">
+        <span class="emoji-float">🎁</span>
+        <h1>Hey Sneha...</h1>
+        <p>I know, I know. You were probably expecting a boring "Happy Birthday" text. But you know me, I can't just be normal, can I?</p>
+        <p>Take a deep breath. This is for you.</p>
+        <button onclick="nextPage(2)">Let's go? ✨</button>
+    </div>
+
+    <div class="page" id="page2">
+        <span class="emoji-float">🙄</span>
+        <h1>Wait, how old are we?</h1>
+        <p>I lost count after you started acting like a grumpy grandma. Just kidding!</p>
+        <p>Actually, I was going to make a joke about your age, but I was afraid you'd throw something at me. Honestly, you manage to look better every year while I just... exist.</p>
+        <button onclick="nextPage(3)">Next (don't kill me) 🏃‍♂️</button>
+    </div>
+
+    <div class="page" id="page3">
+        <span class="emoji-float">🌟</span>
+        <h1>In All Seriousness...</h1>
+        <p>I watch you manage everything—your job, your home, your prep, your family—all while living on your own. It’s actually incredible.</p>
+        <p>I don't say it often because we're too busy roasting each other, but <span class="highlight">I am so incredibly proud of you.</span> You make it look easy, even when I know it isn't.</p>
+        <button onclick="nextPage(4)">Keep reading... 🤍</button>
+    </div>
+
+    <div class="page" id="page4">
+        <span class="emoji-float">🤜🤛</span>
+        <h1>Like Family.</h1>
+        <p>They say you can't choose family, but if I could, I'd still choose this chaotic bond we have. You've been my "person" for 7 years now.</p>
+        <p>Through the flirting, the teasing, and the silence—you've been the most consistent part of my life.</p>
+        <button onclick="nextPage(5)">Almost there...</button>
+    </div>
+
+    <div class="page" id="page5">
+        <span class="emoji-float">🕊️</span>
+        <h1>A Small Promise.</h1>
+        <p>I want you to know that as you chase your dreams, you don't have to carry everything alone. I'm always just one call away—whether you need to vent, cry, or just need someone to laugh at my bad jokes.</p>
+        <p>I'm working hard on my own path right now, but <span class="highlight">wherever my career takes me, I want you to be there.</span></p>
+        <button onclick="nextPage(6)">The Big Wish 🎂</button>
+    </div>
+
+    <div class="page" id="page6">
+        <span class="emoji-float">🎉</span>
+        <h1>Happy Birthday, Sneha!</h1>
+        <p>May this year bring you the same peace and happiness you give to everyone around you. You deserve the world, and I hope I get to see you conquer it.</p>
+        <p style="font-style: italic; font-size: 0.9rem;">(P.S. You're still a nerd, but you're *my* favorite nerd.)</p>
+        <button onclick="nextPage(1)">Read again? 🎈</button>
+    </div>
+</div>
+
+<script>
+    function nextPage(pageNumber) {
+        // Hide all pages
+        const pages = document.querySelectorAll('.page');
+        pages.forEach(page => page.classList.remove('active'));
+        
+        // Show the target page
+        document.getElementById('page' + pageNumber).classList.add('active');
+    }
+</script>
+
+</body>
+</html>
